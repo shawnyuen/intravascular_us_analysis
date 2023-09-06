@@ -13,6 +13,9 @@
 ### (the above patent) Boston Scientific Scimed Inc-Simone Balocco-Systems and Methods for Detecting and Displaying Body Lumen Bifurcations-US11064972B2
 
 ## Automatic Cardiac Phase Detection or Image-gating
+### A Deep Learning Methodology for the Automated Detection of End-diastolic Frames in Intravascular Ultrasound Images IJCI 2021
+### An Off-line Gating Method for Suppressing Motion Artifacts in ICUS Sequence CBM 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482510001356)
+""
 ### Automated Detection of Cardiac Phase from Intracoronary Ultrasound Image Sequences BMME 2015
 ### Image-Based Gating of Intravascular Ultrasound Sequences Using the Phase Information of Dual-Tree Complex Wavelet Transform Coefficients IEEE TMI 2019 [[paper]](https://ieeexplore.ieee.org/document/8704313)
 ### Improving Cardiac Phase Extraction in IVUS Studies by Integration of Gating Methods IEEE TBME 2015
@@ -30,7 +33,8 @@
 ""
 ### (the above patent) 中国科学院深圳先进技术研究院-高智凡-钙化斑块及其声影的超声图像提取系统-CN104637044B
 ### Automated Classification of Dense Calcium Tissues in Gray-scale Intravascular Ultrasound Images Using a Deep Belief Network BMC MI 2019
-### Automated Quantitative Assessment of Coronary Calcification Using Intravascular Ultrasound UMB 2020
+### Automated Quantitative Assessment of Coronary Calcification Using Intravascular Ultrasound UMB 2020 [[paper]](https://www.sciencedirect.com/science/article/pii/S0301562920302040)
+""
 ### Automatic Segmentation of Calcifications in Intravascular Ultrasound Images Using Snakes and the Contourlet Transform UMB 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909013830)
 ""
 ### Calcified Plaque Detection in IVUS Sequences - Preliminary Results Using Convolutional Nets IWAIPR 2018 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-01132-1_4)
@@ -41,6 +45,10 @@
 ### Five Multiresolution-based Calcium Volume Measurement Techniques from Coronary IVUS Videos - A Comparative Approach CMPB 2016 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0169260716300037)
 ""
 ### Intravascular Ultrasound Image Hard Plaque Recognition and Media-adventitia Border Detection IFMBE 2012
+### Intravascular Ultrasound-based Deep Learning for Plaque Characterization in Coronary Artery Disease Atherosclerosis 2021 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0021915021001581)
+"EfficientNets as degree-wise classifier"
+### Neural Angular Plaque Characterization Automated Quantification of Polar Distribution for Plaque Composition STACOM 2021
+"NeuPAC", "This approach inherits the advantages of both labeling and modeling"
 ### Reliable and Accurate Calcium Volume Measurement in Coronary Artery Using Intravascular Ultrasound Videos JMS 2016 [[paper]](https://link.springer.com/article/10.1007/s10916-015-0407-z)
 "K-means, Fuzzy c-Means, and Hidden Markov Random Field"
 ### Segmentation of Calcified Plaques in Intravascular Ultrasound Images 2019 [[paper]](https://link.springer.com/chapter/10.1007/978-981-13-9683-0_7)
@@ -48,37 +56,94 @@
 ### Well-balanced System for Coronary Calcium Detection and Volume Measurement in a Low Resolution Intravascular Ultrasound Videos CBM 2017 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482517300811)
 ""
 
+
 ## Automatic Stent Detection
-### Cascaded Learning in Intravascular Ultrasound Coronary Stent Delineation in Manual Pullbacks JMI 2022 [[paper]](https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-9/issue-2/025001/Cascaded-learning-in-intravascular-ultrasound--coronary-stent-delineation-in/10.1117/1.JMI.9.2.025001.short)
-### Computer-aided Detection of Intracoronary Stent in Intravascular Ultrasound Sequences MP 2016 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/full/10.1118/1.4962927)
-""
-### Intra-coronary Stent Localization in Intravascular Ultrasound Sequences - A Preliminary Study MICCAI-STENT 2017 [[paper]](https://link.springer.com/chapter/10.1007/978-3-319-67534-3_2)
+### Stent Strut Detection by Classifying a Wide Set of IVUS Features MICCAIW-STENT 2012 [[paper]]()
 ""
 ### Learning to Detect Stent Struts in Intravascular Ultrasound IbPRIA 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-38628-2_68)
+""
+### Stent Shape Estimation through a Comprehensive Interpretation of Intravascular Ultrasound Images MICCAI 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-40763-5_43)
+"worth considering"
+### Computer-aided Detection of Intracoronary Stent in Intravascular Ultrasound Sequences MP 2016 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/full/10.1118/1.4962927)
+"reliable detection of stent struts"
+### Intra-coronary Stent Localization in Intravascular Ultrasound Sequences - A Preliminary Study MICCAIW-STENT 2017 [[paper]](https://link.springer.com/chapter/10.1007/978-3-319-67534-3_2)
+""
+### Assessment of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences MP 2018 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.13273)
+""
+### Computer-Aided Detection of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences IVUS 2020 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/B9780128188330000102)
+### Cascaded Learning in Intravascular Ultrasound Coronary Stent Delineation in Manual Pullbacks JMI 2022 [[paper]](https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-9/issue-2/025001/Cascaded-learning-in-intravascular-ultrasound--coronary-stent-delineation-in/10.1117/1.JMI.9.2.025001.short)
+""
 ### Reciprocal Assistance of Intravascular Imaging in Three-dimensional Stent Reconstruction - Using Cross-modal Translation Based on Disentanglement Representation CMIG 2023 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611122001367)
 "unsupervised adaptation"
-### Stent Shape Estimation through a Comprehensive Interpretation of Intravascular Ultrasound Images MICCAI 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-40763-5_43)
 
 
 ## Registration (intra-sequence or cross-modality or cross-sequence)
-### Automatic Non-rigid Temporal Alignment of IVUS Sequences MICCAI 2012 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-33415-3_79)
-### Automatic Non-rigid Temporal Alignment of Intravascular Ultrasound Sequences - Method and Quantitative Validation UBM 2013 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562913005838)
+### A Review of 3D Reconstruction of Coronary Arteries Based on the Co-registration of IVUS and Coronary Angiogram CASH 2014 [[paper]](https://ieeexplore.ieee.org/document/7286660)
+"review paper"
+### A Method for 3D Reconstruction of Coronary Arteries Using Biplane Angiography and Intravascular Ultrasound Images CMIG 2005 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611105000777)
+"Biplane Angiography"
+### A New Method for Real-time Co-registration of 3D Coronary Angiography and Intravascular Ultrasound or Optical Coherence Tomography CRM 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S155383891400089X)
+""
+### An Integrated Framework for Spatio-temporal Registration of Intravascular Ultrasound Pullbacks SPIE MI 2015 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/9419/94190Y/An-integrated-framework-for-spatio-temporal-registration-of-intravascular-ultrasound/10.1117/12.2082313.short)
+""
+### Detailed Investigation of Lumen-Based Tomographic Co-Registration IEEE BIBM 2020 [[paper]](https://ieeexplore.ieee.org/document/9313508)
+""
+### Evaluation of a Framework for the Co-registration of Intravascular Ultrasound and Optical Coherence Tomography Coronary Artery Pullbacks JB 2016 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0021929016311411)
+"cross-modality, IVUS and OCT"
+### Fusion of Angiography and Intravascular Ultrasound in vivo - Establishing the Absolute 3-D Frame Orientation IEEE TBME 1999 [[paper]](https://ieeexplore.ieee.org/document/790492)
+"cross-modality"
+### Integrated System for Quantitative Analysis of Coronary Plaque via Data Fusion of Biplane Angiography and Intravascular Ultrasound 2003
+"cross-modality"
+### Intravascular Ultrasound Registration - Integration with Coronary Angiography CC 2009 [[paper]](https://www.cardiology.theclinics.com/article/S0733-8651(09)00035-6/fulltext)
+"this is a review paper"
+### IVUS Longitudinal and Axial Registration for Atherosclerosis Progression Evaluation Diagnostics 2021
+### Joint Registration of Location and Orientation of Intravascular Ultrasound Pullbacks Using a 3D Graph Based Method SPIE MI 2015 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/9413/94131I/Joint-registration-of-location-and-orientation-of-intravascular-ultrasound-pullbacks/10.1117/12.2081475.short)
+""
+### Off-Line Fusion of Intravascular Ultrasound and Optical Coherence Tomography Images JMIHI 2017
+"cross-modality, IVUS and OCT"
+### Plaque Development - Vessel Curvature - and Wall Shear Stress in Coronary Arteries Assessed by X-ray Angiography and Intravascular Ultrasound MedIA 2006
+"cross-modality", "The presented studies are based on our validated methodology for the three-dimensional fusion of intravascular ultrasound (IVUS) and X-ray angiography"， "The angiography and IVUS data are retrospectively ECG-gated and segmented"
 ### Registration Methods for IVUS - Transversal and Longitudinal Transducer Motion Compensation IEEE TBME 2017 [[paper]](https://ieeexplore.ieee.org/document/7492289)
+""
+### Simultaneous Registration of Location and Orientation in Intravascular Ultrasound Pullbacks Pairs Via 3D Graph-Based Optimization IEEE TMI 2015 [[paper]](https://ieeexplore.ieee.org/document/7122341)
+"cross-sequence"
+### True 3-Dimensional Reconstruction of Coronary Arteries in Patients by Fusion of Angiography and IVUS (ANGUS) and Its Quantitative Validation Circulation 2000 [[paper]](https://www.ahajournals.org/doi/full/10.1161/01.CIR.102.5.511)
+"cross-modality"
+### Image-Based Device Tracking for the Co-registration of Angiography and Intravascular Ultrasound Images MICCAI 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-23623-5_21)
+"cross-modality"
+### Image-based Co-Registration of Angiography and Intravascular Ultrasound Images IEEE TMI 2013 [[paper]](https://ieeexplore.ieee.org/document/6587840)
+"cross-modality"
+### Co-registration of Angiography and Intravascular Ultrasound Images through Image-based Device Tracking CCI 2015 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.1002/ccd.26340)
+"cross-modality"
+### Automatic Non-rigid Temporal Alignment of IVUS Sequences MICCAI 2012 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-33415-3_79)
+"cross-sequence, pre-operative and post-operative"
+### Automatic Non-rigid Temporal Alignment of Intravascular Ultrasound Sequences - Method and Quantitative Validation UBM 2013 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562913005838)
+"cross-sequence, pre-operative and post-operative"
 
 
 ## Segmentation
 ### Advanced Deep Learning Methodology for Accurate Real-time Segmentation of High-resolution Intravascular Ultrasound Images IJCARD 2021
 ### Automatic Coronary Wall Segmentation in Intravascular Ultrasound Images Using Binary Morphological Reconstruction UMB 2011
+### Automatic Lumen Border Detection in IVUS Images Using Deep Learning Model and Handcrafted Features Ultrasonic Imaging 2021 [[paper]](https://journals.sagepub.com/doi/abs/10.1177/0161734620987288)
 ### AwCPM-Net - A Collaborative Constraint GAN for 3D Coronary Artery Reconstruction in Intravascular Ultrasound Sequences IEEE JBHI 2022
 ""
 ### Combining Growcut and Temporal Correlation for IVUS Lumen Segmentation IbPRIA 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-21257-4_69)
 ""
 ### Extraction of Media Adventitia and Luminal Intima Borders by Reconstructing Intravascular Ultrasound Image Sequences MP 2021
+### Fully Automatic Segmentation of Coronary Arteries Based on Deep Neural Network in Intravascular Ultrasound Images MICCAIW-STENT 2018
+### Graph-Based IVUS Segmentation with Efficient Computer-Aided Refinement IEEE TMI 2013 [[paper]](http://ieeexplore.ieee.org/document/6510480/)
+"Milan Sonka"
 ### IVUS Image Segmentation Using Superpixel-Wise Fuzzy Clustering and Level Set Evolution AS 2019
 ### HoliMAb - A Holistic Approach for Media-Adventitia Border Detection in IVUS 2012 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1361841512000898)
 ""
+### POST-IVUS - A Perceptual Organisation-aware Selective Transformer Framework for Intravascular Ultrasound Segmentation MedIA 2023 [[paper]](https://www.sciencedirect.com/science/article/pii/S1361841523001822)
+### Segmentation of Intravascular Ultrasound Images by Mask Propagation Network SPIE MI 2021 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11602/116021A/Segmentation-of-intravascular-ultrasound-images-by-mask-propagation-network/10.1117/12.2582064.short)
+"Shengxian Tu"
 ### Vessel Contour Detection in Intracoronary Images via Bilateral Cross-Domain Adaptation IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10114496)
+""
 ### 血管内超声灰阶图像的自动组织标定
+""
+### 基于 snake 模型的 IVUS 图像序列三维分割方法
 
 
 ## Artifacts
@@ -87,9 +152,6 @@
 ## Evaluation
 ### Accuracy of Stent Measurements Using ECG-Gated Greyscale Intravascular Ultrasound Images - A Validation Study UMB 2009 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909000738)
 "stent measurements using ECG-gated or standard IVUS images"
-### Assessment of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences MP 2018 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.13273)
-""
-### Intra-coronary Stent Localization in Intravascular Ultrasound Sequences - A Preliminary Study STENT 2017 [[paper]](https://link.springer.com/chapter/10.1007/978-3-319-67534-3_2)
 ### Plaque Type - Plaque Burden and Wall Shear Stress Relation in Coronary Arteries Assessed by X-ray Angiography and Intravascular Ultrasound - A Qualitative Study ISBAEL 2011
 ### Relation between Plaque Type - Plaque Thickness - Blood Shear Stress - and Plaque Stress in Coronary Arteries Assessed by X-ray Angiography and Intravascular Ultrasound MP 2012 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1118/1.4760993)
 ### Standardized Evaluation Methodology and Reference Database for Evaluating IVUS Image Segmentation CMIG 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611113001298)
