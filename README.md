@@ -6,6 +6,10 @@
 ### Three-Dimensional Intravascular Reconstruction Techniques Based on Intravascular Ultrasound - A Technical Review IEEE JBHI 2018 [[paper]](https://ieeexplore.ieee.org/document/7927398)
 ### 血管内超声图像后处理综述
 
+## Automatic Image Quality Assessment
+### MUIQA - Image Quality Assessment Database And Algorithm For Medical Ultrasound Images IEEE ICIP 2021 [[paper]](https://ieeexplore.ieee.org/document/9506431)
+""
+
 ## Automatic Bifurcation Detection
 ### Automatic Branching Detection in IVUS Sequences IbPRIA 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-21257-4_16)
 ### Automatic Bifurcation Detection in Coronary IVUS Sequences IEEE TBME 2012
