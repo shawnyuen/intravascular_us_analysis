@@ -41,6 +41,8 @@
 ""
 ### Automatic Segmentation of Calcifications in Intravascular Ultrasound Images Using Snakes and the Contourlet Transform UMB 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909013830)
 ""
+### CADNet - An Advanced Architecture for Automatic Detection of Coronary Artery Calcification and Shadow Border in Intravascular Ultrasound (IVUS) Images PESM 2023 [[paper]](https://link.springer.com/article/10.1007/s13246-023-01250-7)
+""
 ### Calcified Plaque Detection in IVUS Sequences - Preliminary Results Using Convolutional Nets IWAIPR 2018 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-01132-1_4)
 "Frame-wise Classification using ConvNets", "stable frames selection using image-based gating", "calcium presence estimation using ConvNet classification of the IVUS pullback", "Event detection using Gaussian smoothing and thresholding", "F1-measure is 0.67, precision is 0.77, recall is 0.83"
 ### Deep Learning for Calcium Segmentation in Intravascular Ultrasound Images CDBME 2021
