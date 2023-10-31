@@ -1,5 +1,6 @@
 # intravascular_ultrasound_analysis
 
+
 ## Review
 ### Analysis Methods of Coronary Artery Intravascular Images - A Review Neurocomputing 2022 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0925231222003083)
 ### Artificial Intelligence in Intracoronary Imaging CCR 2020 [[paper]](https://link.springer.com/article/10.1007/s11886-020-01299-w)
@@ -10,27 +11,32 @@
 ### MUIQA - Image Quality Assessment Database And Algorithm For Medical Ultrasound Images IEEE ICIP 2021 [[paper]](https://ieeexplore.ieee.org/document/9506431)
 ""
 
+
 ## Automatic Bifurcation Detection
 ### Automatic Branching Detection in IVUS Sequences IbPRIA 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-21257-4_16)
 ### Automatic Bifurcation Detection in Coronary IVUS Sequences IEEE TBME 2012
 "The approach was based on a Random Forest classifier which computed textural descriptors along angular sectors of the image"
 ### (the above patent) Boston Scientific Scimed Inc-Simone Balocco-Systems and Methods for Detecting and Displaying Body Lumen Bifurcations-US11064972B2
 
+
 ## Automatic Cardiac Phase Detection or Image-gating
-### A Deep Learning Methodology for the Automated Detection of End-diastolic Frames in Intravascular Ultrasound Images IJCI 2021
+### A Deep Learning Methodology for the Automated Detection of End-diastolic Frames in Intravascular Ultrasound Images IJCI 2021 [[paper]]()
 ### An Off-line Gating Method for Suppressing Motion Artifacts in ICUS Sequence CBM 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482510001356)
 ""
 ### Automated Detection of Cardiac Phase from Intracoronary Ultrasound Image Sequences BMME 2015
+### CARDIAN - A Novel Computational Approach for Real-time End-diastolic Frame Detection in Intravascular Ultrasound Using Bidirectional Attention Networks FCVM 2023
 ### Image-Based Gating of Intravascular Ultrasound Sequences Using the Phase Information of Dual-Tree Complex Wavelet Transform Coefficients IEEE TMI 2019 [[paper]](https://ieeexplore.ieee.org/document/8704313)
-### Improving Cardiac Phase Extraction in IVUS Studies by Integration of Gating Methods IEEE TBME 2015
+### Improving Cardiac Phase Extraction in IVUS Studies by Integration of Gating Methods IEEE TBME 2015 [[paper]]()
 ### Real-Time Gating of IVUS Sequences Based on Motion Blur Analysis - Method and Quantitative Validation MICCAI 2010 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-15745-5_8)
 ""
+
 
 ## Automatic Keyframes Detection (video summarization, echocardiogram, angiogram)
 ### Automatic Key Frames Detection in Intravascular Ultrasound Sequences MICCAIW-CVII 2011
 "The detection was based on the analysis of vessel morphological profiles extracted using supervised classifiers"
 ### (the above patent) Boston Scientific Scimed Inc-Francesco Ciompi-Systems and Methods for Navigating and Visualizing Intravascular Ultrasound Sequences-US20120283569A1
 ### 血管内超声图像序列关键帧的自动检索 光学工程 2015
+
 
 ## Automatic Plaque Detection
 ### Automated Detection Framework of the Calcified Plaque with Acoustic Shadowing in IVUS Images PLOS ONE 2014 [[paper]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109997)
@@ -69,9 +75,9 @@
 ### Learning to Detect Stent Struts in Intravascular Ultrasound IbPRIA 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-38628-2_68)
 ""
 ### Stent Shape Estimation through a Comprehensive Interpretation of Intravascular Ultrasound Images MICCAI 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-40763-5_43)
-"worth considering"
+"worth considering", "a curve from stent shape estimation simultaneously fulfills three criteria: 1. the shape should cross as many struts as possible, 2. it should fulfill morphopogic constraints with respect to the vessel structure (e.g., no struts inside a calcified region), 3. given the rigidity of the stent meshes, the shape should be as regular as possible", "stent shape estimation and strut detection vs. strut detection and stent shape estimation"
 ### Computer-aided Detection of Intracoronary Stent in Intravascular Ultrasound Sequences MP 2016 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/full/10.1118/1.4962927)
-"reliable detection of stent struts"
+"reliable detection of stent struts", "a curve from stent shape estimation simultaneously fulfills three criteria: 1. the shape should cross as many struts as possible, 2. it should fulfill morphopogic constraints with respect to the vessel structure (e.g., no struts inside a calcified region), 3. given the rigidity of the stent meshes, the shape should be as regular as possible", "stent shape estimation and strut detection vs. strut detection and stent shape estimation"
 ### Intra-coronary Stent Localization in Intravascular Ultrasound Sequences - A Preliminary Study MICCAIW-STENT 2017 [[paper]](https://link.springer.com/chapter/10.1007/978-3-319-67534-3_2)
 ""
 ### Assessment of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences MP 2018 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.13273)
@@ -153,10 +159,10 @@
 
 
 ## Artifacts
-### AIVUS - Guidewire Artifacts Inpainting for Intravascular Ultrasound Imaging With United Spatiotemporal Aggregation Learning IEEE TCI 2022 [[paper]](https://ieeexplore.ieee.org/document/9844289)
+### AIVUS - Guidewire Artifacts Inpainting for Intravascular Ultrasound Imaging With United Spatiotemporal Aggregation Learning IEEE TCI 2022 IF 5.4 [[paper]](https://ieeexplore.ieee.org/document/9844289)
 
 ## Evaluation
-### Accuracy of Stent Measurements Using ECG-Gated Greyscale Intravascular Ultrasound Images - A Validation Study UMB 2009 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909000738)
+### Accuracy of Stent Measurements Using ECG-Gated Greyscale Intravascular Ultrasound Images - A Validation Study UMB 2009 IF 2.9 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909000738)
 "stent measurements using ECG-gated or standard IVUS images"
 ### Plaque Type - Plaque Burden and Wall Shear Stress Relation in Coronary Arteries Assessed by X-ray Angiography and Intravascular Ultrasound - A Qualitative Study ISBAEL 2011
 ### Relation between Plaque Type - Plaque Thickness - Blood Shear Stress - and Plaque Stress in Coronary Arteries Assessed by X-ray Angiography and Intravascular Ultrasound MP 2012 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1118/1.4760993)
