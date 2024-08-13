@@ -159,6 +159,8 @@
 
 
 ## Segmentation
+### Geo-UNet - A Geometrically Constrained Neural Framework for Clinical-Grade Lumen Segmentation in Intravascular Ultrasound MLMI 2024
+"venous IVUS, v-IVUS"
 ### Advanced Deep Learning Methodology for Accurate Real-time Segmentation of High-resolution Intravascular Ultrasound Images IJCARD 2021
 ### An Intravascular Ultrasound Segmentation Network Based on Multi-task Learning SPIE 2022 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12277/122770D/An-intravascular-ultrasound-segmentation-network-based-on-multi-task-learning/10.1117/12.2616202.short)
 ### Attention via Scattering Transforms for Segmentation of Small Intravascular Ultrasound Data Sets MIDL 2021 [[paper]](https://proceedings.mlr.press/v143/bargsten21a)
