@@ -61,36 +61,49 @@
 
 
 ## Automatic Plaque Detection
-### Automated Detection Framework of the Calcified Plaque with Acoustic Shadowing in IVUS Images PLOS ONE 2014 [[paper]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109997)
-""
-### (the above patent) 中国科学院深圳先进技术研究院-高智凡-钙化斑块及其声影的超声图像提取系统-CN104637044B
-### Automated Classification of Dense Calcium Tissues in Gray-scale Intravascular Ultrasound Images Using a Deep Belief Network BMC MI 2019
-### Automatic Detection of Atherosclerotic Plaque and Calcification From Intravascular Ultrasound Images by Using Deep Convolutional Neural Networks IEEE TUFFC 2021 [[paper]](https://ieeexplore.ieee.org/document/9328327)
-""
-### Automated Quantitative Assessment of Coronary Calcification Using Intravascular Ultrasound UMB 2020 [[paper]](https://www.sciencedirect.com/science/article/pii/S0301562920302040)
-"Calcification"
-### Automatic Segmentation of Calcifications in Intravascular Ultrasound Images Using Snakes and the Contourlet Transform UMB 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909013830)
-""
+### An Automatic Segmentation of Calcified Tissue in Forward-looking Intravascular Ultrasound Images BSPC 2025 IF 4.9 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1746809424011534)
+"no paper"
+### Clinical Impact of Deep learning-derived Intravascular Ultrasound Characteristics in Patients with Deferred Coronary Artery IJCARD 2024 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0167527324011653)
+"no paper"
+### Development and Validation of Artificial Intelligence-Based Algorithms for Predicting the Segments Debulked by Rotational Atherectomy Using Intravascular Ultrasound Images AMJCARD 2024 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0002914924003941)
+"no paper"
 ### CADNet - An Advanced Architecture for Automatic Detection of Coronary Artery Calcification and Shadow Border in Intravascular Ultrasound (IVUS) Images PESM 2023 [[paper]](https://link.springer.com/article/10.1007/s13246-023-01250-7)
-""
-### Calcified Plaque Detection in IVUS Sequences - Preliminary Results Using Convolutional Nets IWAIPR 2018 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-01132-1_4)
-"Frame-wise Classification using ConvNets", "stable frames selection using image-based gating", "calcium presence estimation using ConvNet classification of the IVUS pullback", "Event detection using Gaussian smoothing and thresholding", "F1-measure is 0.67, precision is 0.77, recall is 0.83"
-### Deep Learning for Calcium Segmentation in Intravascular Ultrasound Images CDBME 2021
-### Detection and Quantification of Calcifications in Intravascular Ultrasound Images by Automatic Thresholding UMB 2008 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562907003365)
-"Detection and Quantification"
-### Five Multiresolution-based Calcium Volume Measurement Techniques from Coronary IVUS Videos - A Comparative Approach CMPB 2016 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0169260716300037)
-""
-### Intravascular Ultrasound Image Hard Plaque Recognition and Media-adventitia Border Detection IFMBE 2012
+"read done", "India", "segmentation"
+### Automatic Detection of Atherosclerotic Plaque and Calcification From Intravascular Ultrasound Images by Using Deep Convolutional Neural Networks IEEE TUFFC 2021 [[paper]](https://ieeexplore.ieee.org/document/9328327)
+"read done", "important paper", "20 mhz"
+### Deep Learning for Calcium Segmentation in Intravascular Ultrasound Images CDBME 2021 [[paper]](https://www.degruyter.com/document/doi/10.1515/cdbme-2021-1021/html)
+"read done", "23 cases, 620 frames", "20 MHz", "500x500", "Figure 3 is interesting"
 ### Intravascular Ultrasound-based Deep Learning for Plaque Characterization in Coronary Artery Disease Atherosclerosis 2021 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0021915021001581)
-"EfficientNets as degree-wise classifier"
-### Neural Angular Plaque Characterization Automated Quantification of Polar Distribution for Plaque Composition STACOM 2021
-"NeuPAC", "This approach inherits the advantages of both labeling and modeling"
-### Reliable and Accurate Calcium Volume Measurement in Coronary Artery Using Intravascular Ultrasound Videos JMS 2016 [[paper]](https://link.springer.com/article/10.1007/s10916-015-0407-z)
-"K-means, Fuzzy c-Means, and Hidden Markov Random Field"
+"read done", "EfficientNets as degree-wise classifier", "Asan Medical Center"
+### Neural Angular Plaque Characterization - Automated Quantification of Polar Distribution for Plaque Composition STACOM 2021 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-93722-5_13)
+"no paper", "NeuPAC", "This approach inherits the advantages of both labeling and modeling"
+### Automated Quantitative Assessment of Coronary Calcification Using Intravascular Ultrasound UMB 2020 IF 2.4 [[paper]](https://www.sciencedirect.com/science/article/pii/S0301562920302040)
+"read done", "important paper", "Calcification", "a radial basis function (RBF) support vector classification (SVC) model"
+### Automated Classification of Dense Calcium Tissues in Gray-scale Intravascular Ultrasound Images Using a Deep Belief Network BMC MI 2019 [[paper]](https://link.springer.com/article/10.1186/s12880-019-0403-8)
+"read done", "automatically characterize dense calcium (DC) tissue", "Republic of Korea"
 ### Segmentation of Calcified Plaques in Intravascular Ultrasound Images 2019 [[paper]](https://link.springer.com/chapter/10.1007/978-981-13-9683-0_7)
-### Shape-Based Approach for Coronary Calcium Lesion Volume Measurement on Intravascular Ultrasound Imaging and Its Association With Carotid Intima-Media Thickness JUM 2015 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.7863/ultra.34.3.469)
+"nothing?", "read done"
+### Calcified Plaque Detection in IVUS Sequences - Preliminary Results Using Convolutional Nets IWAIPR 2018 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-01132-1_4)
+"read done", "Frame-wise Classification using ConvNets", "stable frames selection using image-based gating", "calcium presence estimation using ConvNet classification of the IVUS pullback", "Event detection using Gaussian smoothing and thresholding", "F1-measure is 0.67, precision is 0.77, recall is 0.83"
+### Wall-based Measurement Features Provides an Improved IVUS Coronary Artery Risk Assessment When Fused with Plaque Texture-based Features during Machine Learning Paradigm CBM 2017 IF 7.0 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482517303451)
+"India", "nothing?"
 ### Well-balanced System for Coronary Calcium Detection and Volume Measurement in a Low Resolution Intravascular Ultrasound Videos CBM 2017 IF 7.7 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482517300811)
-"calcification"
+"read done", "calcification", "India"， "classification methods: Threshold, FCM, K-means, and HMRF", "no novelty"
+### Five Multiresolution-based Calcium Volume Measurement Techniques from Coronary IVUS Videos - A Comparative Approach CMPB 2016 IF 4.9 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0169260716300037)
+"read done"
+### Reliable and Accurate Calcium Volume Measurement in Coronary Artery Using Intravascular Ultrasound Videos JMS 2016 [[paper]](https://link.springer.com/article/10.1007/s10916-015-0407-z)
+"read done", "K-means, Fuzzy c-Means, and Hidden Markov Random Field"
+### Shape-Based Approach for Coronary Calcium Lesion Volume Measurement on Intravascular Ultrasound Imaging and Its Association With Carotid Intima-Media Thickness JUM 2015 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.7863/ultra.34.3.469)
+"nothing", "read done"
+### Automated Detection Framework of the Calcified Plaque with Acoustic Shadowing in IVUS Images PLOS ONE 2014 [[paper]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0109997)
+"read done", "20MHz", "Rayleigh mixture model", "Markov random field", "中国科学院深圳先进技术研究院-高智凡-钙化斑块及其声影的超声图像提取系统-CN104637044B"
+### Rayleigh Mixture Model for Plaque Characterization in Intravascular Ultrasound IEEE TBME 2011 [[paper]](https://ieeexplore.ieee.org/document/5688445)
+"read done", "Francesco Ciompi", "RMM"
+### Automatic Segmentation of Calcifications in Intravascular Ultrasound Images Using Snakes and the Contourlet Transform UMB 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909013830)
+"read done", "Junbo Ge", "Snakes", "the Contourlet Transform", ""
+### Detection and Quantification of Calcifications in Intravascular Ultrasound Images by Automatic Thresholding UMB 2008 IF 2.4 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562907003365)
+"read done", "Detection and Quantification", "40 MHz"
+### 基于血管内超声图像自动识别易损斑块 光学精密工程 2011
 
 
 ## Automatic Stent Detection
@@ -186,6 +199,8 @@
 "venous IVUS, v-IVUS", "BSC", "Deep Vein Thrombosis, DVT"
 ### POLYCORE - Polygon-based Contour Refinement for Improved Intravascular Ultrasound Segmentation CBM 2024 [[paper]](https://www.sciencedirect.com/science/article/pii/S0010482524012472)
 ""
+### 3D Pyramidal Densely Connected Network with Cross-frame Uncertainty Guidance for Intravascular Ultrasound Sequence Segmentation PMB 2023 IF 3.3 [[paper]](https://iopscience.iop.org/article/10.1088/1361-6560/acb988/meta)
+""
 ### CNN-based Automatic Segmentation of Lumen & Media Boundaries in IVUS Images Using Closed Polygonal Chains arXiv 2023 [[paper]](https://arxiv.org/abs/2309.17406)
 ""
 ### Deep Learning Paradigm and Its Bias for Coronary Artery Wall Segmentation in Intravascular Ultrasound Scans - A Closer Look JCDD 2023 IF 2.4
@@ -194,7 +209,8 @@
 ""
 ### Vessel Contour Detection in Intracoronary Images via Bilateral Cross-Domain Adaptation IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10114496)
 ""
-### Advanced Deep Learning Methodology for Accurate Real-time Segmentation of High-resolution Intravascular Ultrasound Images IJCARD 2021
+### Advanced Deep Learning Methodology for Accurate Real-time Segmentation of High-resolution Intravascular Ultrasound Images IJCARD 2021 IF 3.2 [[papper]](https://www.sciencedirect.com/science/article/abs/pii/S0167527321010287)
+""
 ### An Intravascular Ultrasound Segmentation Network Based on Multi-task Learning SPIE 2022 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12277/122770D/An-intravascular-ultrasound-segmentation-network-based-on-multi-task-learning/10.1117/12.2616202.short)
 ### Attention via Scattering Transforms for Segmentation of Small Intravascular Ultrasound Data Sets MIDL 2021 [[paper]](https://proceedings.mlr.press/v143/bargsten21a)
 ""
@@ -226,12 +242,18 @@
 """
 ### Vessel Contour Detection in Intracoronary Images via Bilateral Cross-Domain Adaptation IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10114496)
 ""
+### Segmentation Method of Intravascular Ultrasound Images of Human Coronary Arteries CMIG 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611113001456)
+""
+### Intravascular Ultrasound Image Hard Plaque Recognition and Media-adventitia Border Detection IFMBE 2012
+### Intravascular Ultrasound Image Segmentation - A Fast-Marching Method MICCAI 2003 [[paper]](https://link.springer.com/chapter/10.1007/978-3-540-39903-2_53)
+""
+### 基于扩散模型的自监督预训练血管内超声图像分割方法 2024
+""
 ### 血管内超声灰阶图像的自动组织标定
 ""
 ### 基于 snake 模型的 IVUS 图像序列三维分割方法
-### 结合极坐标建模与神经网络的IVUS图像分割 光电工程 2023
 ""
-### Segmentation Method of Intravascular Ultrasound Images of Human Coronary Arteries CMIG 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611113001456)
+### 结合极坐标建模与神经网络的IVUS图像分割 光电工程 2023
 ""
 
 
@@ -240,9 +262,16 @@
 "no paper"
 ### AIVUS - Guidewire Artifacts Inpainting for Intravascular Ultrasound Imaging With United Spatiotemporal Aggregation Learning IEEE TCI 2022 IF 5.4 [[paper]](https://ieeexplore.ieee.org/document/9844289)
 ""
+### An Automatic Approach for Artifacts Detection and Shadow Enhancement in Intravascular Ultrasound Images SIVP 2017 [[paper]](https://link.springer.com/article/10.1007/s11760-016-1051-x)
+"Iran"
+### Automatic Shadow Detection in Intravascular Ultrasound Images Using Adaptive Thresholding IEEE ICSMC 2012 [[paper]](https://ieeexplore.ieee.org/document/6378062)
+""
 ### Modelling of Image-catheter Motion for 3-D IVUS MedIA 2009
 ### Accuracy in Prediction of Catheter Rotation in IVUS With Feature-Based Optical Flow—A Phantom Study IEEE TITB 2008 [[paper]](https://ieeexplore.ieee.org/document/4358909)
 ""
+
+## Generation
+### 血管内超声图像的仿真 声学学报 2008
 
 
 ## Evaluation
