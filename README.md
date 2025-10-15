@@ -10,7 +10,7 @@
 
 ## Automatic Image Quality Assessment
 ### MUIQA - Image Quality Assessment Database And Algorithm For Medical Ultrasound Images IEEE ICIP 2021 [[paper]](https://ieeexplore.ieee.org/document/9506431)
-""
+`SJTU`
 
 
 ## Automatic Bifurcation Detection
@@ -20,38 +20,61 @@
 ### (the above patent) Boston Scientific Scimed Inc-Simone Balocco-Systems and Methods for Detecting and Displaying Body Lumen Bifurcations-US11064972B2
 
 
-## Automatic Cardiac Phase Detection or Image-gating
+## Automatic Cardiac Phase Detection or Image-gating or Motion Correction
 ### Cardiac Dynamics Compensation for Intravascular Ultrasound Sequences SPIE MI 2023 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12464/124643Q/Cardiac-dynamics-compensation-for-intravascular-ultrasound-sequences/10.1117/12.2653405.short)
-"no paper, just read abstract", "Shengxian Tu", "35 pullbacks"
-### A Deep Learning Methodology for the Automated Detection of End-diastolic Frames in Intravascular Ultrasound Images IJCI 2021 [[paper]]()
-""
+`no paper, just read abstract`, `Shengxian Tu`, `35 pullbacks`
 ### CARDIAN - A Novel Computational Approach for Real-time End-diastolic Frame Detection in Intravascular Ultrasound Using Bidirectional Attention Networks FCVM 2023 [[paper]](https://www.frontiersin.org/articles/10.3389/fcvm.2023.1250800/full)
-""
-### An Off-line Gating Method for Suppressing Motion Artifacts in ICUS Sequence CBM 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482510001356)
-""
-### Automated Detection of Cardiac Phase from Intracoronary Ultrasound Image Sequences BMME 2015
-""
-### Cardiac Phase Detection in Intravascular Ultrasound Images SPIE MI 2008 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6920/69200D/Cardiac-phase-detection-in-intravascular-ultrasound-images/10.1117/12.769670.short)
-""
-### Image-based Cardiac Phase Retrieval in Intravascular Ultrasound Sequences IEEE TUFFC 2011 [[paper]](https://ieeexplore.ieee.org/document/5688401)
-""
-### Image-based ECG Sampling of IVUS Sequences IEEE ULTSYM 2008
-""
-### Image-Based Frame Gating of IVUS Pullbacks - A Surrogate for ECG IEEE ICASSP 2007 [[paper]]()
-""
-### Image-Based Gating of Intravascular Ultrasound Pullback Sequences IEEE TITB 2008 [[paper]]()
-""
+``
+### A Deep Learning Method for Motion Artifact Correction in Intravascular Photoacoustic Image Sequence 2022
+``
+### A Deep Learning Methodology for the Automated Detection of End-diastolic Frames in Intravascular Ultrasound Images IJCI 2021 [[paper]]()
+``
 ### Image-Based Gating of Intravascular Ultrasound Sequences Using the Phase Information of Dual-Tree Complex Wavelet Transform Coefficients IEEE TMI 2019 IF 10.6 [[paper]](https://ieeexplore.ieee.org/document/8704313)
-""
-### Improving Cardiac Phase Extraction in IVUS Studies by Integration of Gating Methods IEEE TBME 2015 [[paper]]()
-""
+``
+### Rigid and elastic registration for coronary artery IVUS images 2016
+``
+### Automated Detection of Cardiac Phase from Intracoronary Ultrasound Image Sequences BMME 2015
+``
+### Improving Cardiac Phase Extraction in IVUS Studies by Integration of Gating Methods IEEE TBME 2015 [[paper]](https://ieeexplore.ieee.org/document/7132741)
+``
+### Compensation of in-plane rigid motion for in vivo intracoronary ultrasound image sequence CBM 2013
+``
+### Image-based Cardiac Phase Retrieval in Intravascular Ultrasound Sequences IEEE TUFFC 2011 [[paper]](https://ieeexplore.ieee.org/document/5688401)
+``
+### An Off-line Gating Method for Suppressing Motion Artifacts in ICUS Sequence CBM 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482510001356)
+``
 ### Manifold Learning for Image-Based Gating of Intravascular Ultrasound(IVUS) Pullback Sequences MIAR 2010 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-15699-1_15)
-""
+``
 ### Real-Time Gating of IVUS Sequences Based on Motion Blur Analysis - Method and Quantitative Validation MICCAI 2010 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-15745-5_8)
-""
+``
+### Modelling of Image-Catheter Motion for 3-D IVUS MeIA 2009 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1361841508000704)
+`Cited by 44 in 20251015`
+### Cardiac Phase Detection in Intravascular Ultrasound Images SPIE MI 2008 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6920/69200D/Cardiac-phase-detection-in-intravascular-ultrasound-images/10.1117/12.769670.short)
+``
+### Image-based ECG Sampling of IVUS Sequences IEEE ULTSYM 2008
+``
+### Image-Based Gating of Intravascular Ultrasound Pullback Sequences IEEE TITB 2008 [[paper]]()
+``
+### Improving IVUS Palpography by Incorporation of Motion Compensation Based on Block Matching and Optical Flow IEEE TUFFC 2008
+``
+### Assessing Artery Motion Compensation in IVUS 2007
+``
+### Image-Based Frame Gating of IVUS Pullbacks - A Surrogate for ECG IEEE ICASSP 2007 [[paper]]()
+``
+### Motion Compensation for Intravascular Ultrasound Palpography IEEE TUFFC 2006
+``
+### Reducing Cardiac Motion in IVUS Sequences CinC 2006 [[paper]](https://ieeexplore.ieee.org/document/4511944)
+`Cited by 3`
+### Vessel Structures Alignment by Spectral Analysis of IVUS Sequences MICCAIW 2006 [[paper]]()
+``
 ### Retrospective Image-based Gating of Intracoronary Ultrasound Images for Improved Quantitative Analysis - The Intelligate Method CCI 2004 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.1002/ccd.10693)
+``
+### 抑制心血管图像序列中运动伪影的无监督深度学习方法  智能系统学报 2025
+``
+### 一种抑制 IVUS 图像序列中运动伪像的方法 图学学报 2013
+``
 ### 华北电力大学（保定）-孙正-一种心血管图像序列中运动伪影的抑制方法、 系统及介质-CN116385585A
-""
+``
 
 
 ## Automatic Keyframes Detection (video summarization, echocardiogram, angiogram)
@@ -113,7 +136,7 @@
 ### Reciprocal Assistance of Intravascular Imaging in Three-dimensional Stent Reconstruction - Using Cross-modal Translation Based on Disentanglement Representation CMIG 2023 IF 5.4 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611122001367)
 "unsupervised adaptation", `citations 6, 20250311`
 ### Cascaded Learning in Intravascular Ultrasound Coronary Stent Delineation in Manual Pullbacks JMI 2022 [[paper]](https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-9/issue-2/025001/Cascaded-learning-in-intravascular-ultrasound--coronary-stent-delineation-in/10.1117/1.JMI.9.2.025001.short)
-"important", "Philips Research", `citations 14, 20250311`
+`important`, `Philips Research`, `citations 14, 20250311`
 ### Automatic detection of vessel structure by deep learning using intravascular ultrasound images of the coronary arteries PLOS ONE 2021 [[paper]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255577)
 `stent struct segmentation`
 ### Delineation of Coronary Stents in Intravascular Ultrasound Pullbacks SPIE MI 2021 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11598/115980Y/Delineation-of-coronary-stents-in-intravascular-ultrasound-pullbacks/10.1117/12.2580710.short)
@@ -212,6 +235,8 @@
 `citations 5, check done`, `no paper`
 ### CNN-based Automatic Segmentation of Lumen & Media Boundaries in IVUS Images Using Closed Polygonal Chains arXiv 2023 [[paper]](https://arxiv.org/abs/2309.17406)
 ""
+### Coupled Contour Regression for Efficient Delineation of Lumen and External Elastic Lamina in Intravascular Ultrasound Images IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10271560)
+``
 ### Deep Learning Paradigm and Its Bias for Coronary Artery Wall Segmentation in Intravascular Ultrasound Scans - A Closer Look JCDD 2023 IF 2.4
 "India"
 ### POST-IVUS - A Perceptual Organisation-aware Selective Transformer Framework for Intravascular Ultrasound Segmentation MedIA 2023 [[paper]](https://www.sciencedirect.com/science/article/pii/S1361841523001822)
@@ -226,7 +251,7 @@
 ### Automatic Coronary Wall Segmentation in Intravascular Ultrasound Images Using Binary Morphological Reconstruction UMB 2011
 ### Automatic Lumen Border Detection in IVUS Images Using Deep Learning Model and Handcrafted Features Ultrasonic Imaging 2021 [[paper]](https://journals.sagepub.com/doi/abs/10.1177/0161734620987288)
 ### AwCPM-Net - A Collaborative Constraint GAN for 3D Coronary Artery Reconstruction in Intravascular Ultrasound Sequences IEEE JBHI 2022 [[paper]](https://ieeexplore.ieee.org/document/9699041)
-""
+``
 ### Capsule Networks for Segmentation of Small Intravascular Ultrasound Image Datasets IJCARS 2021 [[paper]](https://link.springer.com/article/10.1007/s11548-021-02417-x)
 ""
 ### Combining Growcut and Temporal Correlation for IVUS Lumen Segmentation IbPRIA 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-21257-4_69)
@@ -234,19 +259,25 @@
 ### Convolutional Networks for the Segmentation of Intravascular Ultrasound Images - Evaluation on a Multicenter Dataset CMPB 2022 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0169260721006738)
 ""
 ### Extraction of Media Adventitia and Luminal Intima Borders by Reconstructing Intravascular Ultrasound Image Sequences MP 2021
+### Automated Lumen Segmentation Using Multi-frame Convolutional Neural Networks in Intravascular Ultrasound Datasets EHJDH 2020 [[paper]](https://academic.oup.com/ehjdh/article/1/1/75/5998645)
+`MFCNN`, `Adding information about neighbouring frames surrounding the frame of interest consistently improved the segmentation performance`
 ### Privileged Modality Distillation for Vessel Border Detection in Intracoronary Imaging IEEE TMI 2020 [[paper]](https://ieeexplore.ieee.org/document/8896024)
-"William Kongto Hau"
-### Fully Automatic Segmentation of Coronary Arteries Based on Deep Neural Network in Intravascular Ultrasound Images MICCAIW-STENT 2018
-### Graph-Based IVUS Segmentation with Efficient Computer-Aided Refinement IEEE TMI 2013 [[paper]](http://ieeexplore.ieee.org/document/6510480/)
-"Milan Sonka"
-### IVUS Image Segmentation Using Superpixel-Wise Fuzzy Clustering and Level Set Evolution AS 2019
-### HoliMAb - A Holistic Approach for Media-Adventitia Border Detection in IVUS 2012 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1361841512000898)
-""
+`William Kongto Hau`, `IVUS + IVOCT`
+### Supervised machine learning for coronary artery lumen segmentation in intravascular ultrasound images 2020 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.1002/cnm.3348)
 ### Context-Aware Inductive Bias Learning for Vessel Border Detection in Multi-modal Intracoronary Imaging MICCAI 2019 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-32245-8_86)
 ""
+### IVUS Image Segmentation Using Superpixel-Wise Fuzzy Clustering and Level Set Evolution AS 2019
 ### Robust Segmentation of Arterial Walls in Intravascular Ultrasound Images Using Dual Path U-Net Ultrasonics 2019 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0041624X18308059)
+### Automatic Detection of Lumen and Media in the IVUS Images Using U-Net with VGG16 Encoder arXiv 2018 [[paper]](https://arxiv.org/abs/1806.07554)
+``
+### Fully Automatic Segmentation of Coronary Arteries Based on Deep Neural Network in Intravascular Ultrasound Images MICCAIW-STENT 2018
+### IVUS-Net - An Intravascular Ultrasound Segmentation Network Smart Multimedia 2018 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-04375-9_31)
+### Graph-Based IVUS Segmentation with Efficient Computer-Aided Refinement IEEE TMI 2013 [[paper]](http://ieeexplore.ieee.org/document/6510480/)
+"Milan Sonka"
+### HoliMAb - A Holistic Approach for Media-Adventitia Border Detection in IVUS 2012 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1361841512000898)
+""
 ### Segmentation of Intravascular Ultrasound Images by Mask Propagation Network SPIE MI 2021 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11602/116021A/Segmentation-of-intravascular-ultrasound-images-by-mask-propagation-network/10.1117/12.2582064.short)
-"no paper, just read abstract", "Shengxian Tu", "results are very good", "using information from previous frame and current frame to predict the mask probability map"
+`no paper, just read abstract`, `Shengxian Tu`, `results are very good`, `using information from previous frame and current frame to predict the mask probability map`
 ### Tailored Methods for Segmentation of Intravascular Ultrasound Images via Convolutional Neural Networks SPIE MI 2021 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11602/1160204/Tailored-methods-for-segmentation-of-intravascular-ultrasound-images-via-convolutional/10.1117/12.2580720.short)
 """
 ### Vessel Contour Detection in Intracoronary Images via Bilateral Cross-Domain Adaptation IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10114496)
@@ -256,7 +287,18 @@
 ### Segmentation Method of Intravascular Ultrasound Images of Human Coronary Arteries CMIG 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611113001456)
 ""
 ### Intravascular Ultrasound Image Hard Plaque Recognition and Media-adventitia Border Detection IFMBE 2012
+### A Holistic Approach for the Detection of Media-Adventitia Border in IVUS MICCAI 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-23626-6_51)
+### A Snake-based Method for Segmentation of Intravascular Ultrasound Images and its in vivo Validation Ultrasonics 2011 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0041624X10001149)
+``
+### A Fully Automated Texture-based Approach for the Segmentation of Sequential IVUS Images 2010
+### An Automatic Media-Adventitia Border Segmentation Approach for IVUS Images CinC 2010 [[paper]](https://ieeexplore.ieee.org/document/5737991)
+### User-Agent Cooperation in Multiagent IVUS Image Segmentation IEEE TMI 2009 [[paper]](https://ieeexplore.ieee.org/document/4556630)
+``
+### A Probabilistic Segmentation Method for the Identification of Luminal Borders in Intravascular Ultrasound Images CVPR 2008 [[paper]](https://ieeexplore.ieee.org/document/4587484)
+``
+### Detection of the Lumen and Media-Adventitia Borders in IVUS Imaging IEEE ICSP 2008
 ### Shape-driven Segmentation of the Arterial Wall in Intravascular Ultrasound Images IEEE TITB 2008
+### Automated IVUS Contour Detection Using Intesity Features and Radial Basis Function Approximation IEEE CBMS 2007
 ### An Automated Model for Rapid and Reliable Segmentation of Intravascular Ultrasound Images 2006
 ### Shape-driven Segmentation of the Arterial Wall in Intravascular Ultrasound Images CVII 2006
 ### Statistical Strategy for Anisotropic Adventitia Modelling in IVUS IEEE TMI 2006
@@ -300,6 +342,30 @@
 ""
 ### Deep Learning for Guidewire Detection in Intravascular Ultrasound Images CDBME 2021 [[paper]](https://www.degruyter.com/document/doi/10.1515/cdbme-2021-1023/html)
 
+## Denoising
+### Speckle Noise Reduction in Intravascular Ultrasound Images Using Hybrid Model 2024 [[paper]](https://ieeexplore.ieee.org/document/10894634)
+`no paper`, `neural network`
+### Performance Analysis of Various Denoising Filters on Intravascular Ultrasound Coronary Artery Images IMA 2022 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.1002/ima.22833)
+`no paper`, `Cited by 3, finied read`
+### Noise-specific Denoising Method with Applications to High-frequency Ultrasonic Images arXiv 2022 [[paper]](https://arxiv.org/abs/2201.08527)
+`total variation`
+### Performance Evaluation of Filters for De-noising the Intravascular Ultrasound (IVUS) Images IJIT 2021 [[paper]](https://link.springer.com/article/10.1007/s41870-020-00500-1)
+`Wavelet is the best`, `Cited by 8, finied read`, `India`
+### A Comparative Study on Despeckling Techniques in Intravascular Ultrasound Images 2019
+`Cited by 4, finied read`, `Iran`
+### Wavelet Based Non Local Means Filter for Despeckling of Intravascular Ultrasound Image 2015 [[paper]](https://ieeexplore.ieee.org/document/7275802)
+`Cited by 14, finied read`, `India`, `AVI and TIFF`
+### Denoising Of Intravascular Ultrasound Images - A Comparative Study 2014 [[paper]](https://www.academia.edu/download/109157660/IJETAE_0414_78.pdf)
+`Cited by 1, finied read`, `India`
+### Despeckling of Intravascular Ultrasound Images Using Curvelet Transform 2012 [[paper]](https://ieeexplore.ieee.org/document/6481942)
+`Tunisia`
+### Noise Reduction in Intravascular Ultrasound Images Using Curvelet Transform and Adaptive Complex Diffusion Filter - A Comparative Study 2012 [[paper]](https://ieeexplore.ieee.org/document/6292605)
+`Iran`, `Cited by 14, finied read`
+### Wavelet Filters Analysis for Speckle Reduction in Intravascular Ultrasound Images 2012 [[paper]](https://ieeexplore.ieee.org/document/6481944)
+`Tunisie`, `Cited by 12, finied read`
+### 血管内超声图像序列的自动降噪方法 2015 [[paper]](https://www.doc88.com/p-1816160169397.html)
+``
+
 ## Generation
 ### 血管内超声图像的仿真 声学学报 2008
 
@@ -313,8 +379,14 @@
 
 
 ## Medicine
+### Artificial intelligence–powered Software Outperforms Interventional Cardiologists in Assessment of IVUS-based Stent Optimization CRM 2025 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1553838925003975)
+`AVVIGO™+`, `The analysis time was significantly shorter with AVVIGO™+ (0.76 ± 0.39 min) vs IC (1.89 ± 0.62 min) (p < 0.0001), representing a 59.7 % reduction, 22.2s ~ 69.0s`, `60 patients (47,997 IVUS frames)`
+### Accuracy of IVUS-Based Machine Learning Segmentation Assessment of Coronary Artery Dimensions and Balloon Sizing JACC - Advances 2023 [[paper]](https://www.jacc.org/doi/abs/10.1016/j.jacadv.2023.100564)
+`Boston Scientiﬁc Corporation`
 ### Intravascular Imaging–Guided or Angiography-Guided Complex PCI NEJM 2023 [[paper]]()
 ""
+### Intravascular Ultrasound–Derived Calcium Score to Predict Stent Expansion in Severely Calcified Lesions CCI 2021 [[paper]]()
+``
 ### Intravascular Ultrasound-based Deep Learning for Plaque Characterization in Coronary Artery Disease Atherosclerosis 2021 IF 4.9 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0021915021001581)
 "read done", "EfficientNets as degree-wise classifier", "Asan Medical Center"
 ### Stent Expansion Indexes to Predict Clinical Outcomes - An IVUS Substudy From ADAPT-DES JACCCI 2021 [[paper]](https://www.jacc.org/doi/abs/10.1016/j.jcin.2021.05.019)
@@ -324,7 +396,7 @@
 ### Impact of Intravascular Ultrasound-Guided Percutaneous Coronary Intervention on Long-Term Clinical Outcomes in Patients Undergoing Complex Procedures JACCCI 2019 [[paper]]()
 ""
 ### Validation of a Novel System for Co-Registration of Coronary Angiographic and Intravascular Ultrasound Imaging CRM 2019 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1553838918304640)
-"ACR of CAG and IVUS"
+`ACR of CAG and IVUS`, `paper is ugly`
 ### Intravascular Ultrasound Versus Angiography-Guided Drug-Eluting Stent Implantation - The ULTIMATE Trial JACC 2018 IF 24 [[paper]](https://www.jacc.org/doi/abs/10.1016/j.jacc.2018.09.013)
 ""
 ### Reproducibility of Quantitative Measurements from Intracoronary Ultrasound Images - Beat-to-beat Variability and Influence of the Cardiac Cycle EHJ 1996
