@@ -2,13 +2,18 @@
 
 
 ## Review
+### A State-Of-The-Art Review on Coronary Artery Border Segmentation Algorithms for Intravascular Ultrasound (IVUS) Images CET 2023 [[paper]](https://link.springer.com/article/10.1007/s13239-023-00654-6)
+`Cited by 22`
 ### Analysis Methods of Coronary Artery Intravascular Images - A Review Neurocomputing 2022 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0925231222003083)
 ""
 ### Artificial Intelligence in Intracoronary Imaging CCR 2020 [[paper]](https://link.springer.com/article/10.1007/s11886-020-01299-w)
 ### Three-Dimensional Intravascular Reconstruction Techniques Based on Intravascular Ultrasound - A Technical Review IEEE JBHI 2018 [[paper]](https://ieeexplore.ieee.org/document/7927398)
 ### Review of Segmentation Techniques for Intravascular Ultrasound (IVUS) Images ICSCN 2017 [[paper]](https://ieeexplore.ieee.org/document/8085670)
 `Citations 7, check in 20260109`
-### 血管内超声图像后处理综述 图学学报 2015
+### 血管内超声图像后处理综述 图学学报 2015 [[paper]](http://www.txxb.com.cn/CN/abstract/abstract443.shtml)
+``
+### A State-of-the-Art Review on Segmentation Algorithms in Intravascular Ultrasound (IVUS) Images IEEE TITB 2012 [[paper]](https://ieeexplore.ieee.org/document/6159086)
+`Cited by 208`
 
 
 ## CTO 3D
@@ -34,7 +39,7 @@
 ### Automatic Branching Detection in IVUS Sequences IbPRIA 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-21257-4_16)
 `Citations 6, check in 20260109`
 ### Boston Scientific Scimed Inc-Simone Balocco-Systems and Methods for Detecting and Displaying Body Lumen Bifurcations-US11064972B2
-`the patent of Automatic Bifurcation Detection in Coronary IVUS Sequences IEEE TBME 2012`
+`the patent of Automatic Bifurcation Detection in Coronary IVUS Sequences IEEE TBME 2012`, `Angular Section Classification is based on machine learning`
 
 
 ## Automatic Cardiac Phase Detection or Image-gating or Motion Correction
@@ -155,7 +160,7 @@
 ### Rayleigh Mixture Model for Plaque Characterization in Intravascular Ultrasound IEEE TBME 2011 [[paper]](https://ieeexplore.ieee.org/document/5688445)
 "read done", "Francesco Ciompi", "RMM"
 ### Automatic Segmentation of Calcifications in Intravascular Ultrasound Images Using Snakes and the Contourlet Transform UMB 2010 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562909013830)
-"read done", "Junbo Ge", "Snakes", "the Contourlet Transform", ""
+`Cited by 52`, `read done`, `Junbo Ge`, `Snakes`, `the Contourlet Transform`
 ### Automatic Segmentation of Calcified Plaques and Vessel Borders in IVUS Images IJCARS 2008
 ### Detection and Quantification of Calcifications in Intravascular Ultrasound Images by Automatic Thresholding UMB 2008 IF 2.4 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562907003365)
 `read done`, `Detection and Quantification`, `40 MHz`
@@ -168,32 +173,31 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 
 ## Automatic Stent Detection/Segmentation
 ### Reciprocal Assistance of Intravascular Imaging in Three-dimensional Stent Reconstruction - Using Cross-modal Translation Based on Disentanglement Representation CMIG 2023 IF 5.4 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611122001367)
-`Citations 7, check in 20260109`, `Shengxian Tu`, `unsupervised adaptation`
+`Citations 7, check in 20260109`, `Shengxian Tu`, `unsupervised adaptation`, `deep learning`
 ### Cascaded Learning in Intravascular Ultrasound Coronary Stent Delineation in Manual Pullbacks JMI 2022 [[paper]](https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging/volume-9/issue-2/025001/Cascaded-learning-in-intravascular-ultrasound--coronary-stent-delineation-in/10.1117/1.JMI.9.2.025001.short)
-`important`, `Philips Research`, `citations 14, 20250311`
-### Automatic detection of vessel structure by deep learning using intravascular ultrasound images of the coronary arteries PLOS ONE 2021 [[paper]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255577)
-`stent struct segmentation`
+`important`, `Philips Research`, `citations 14, 20250311`, `deep learning`
+### Automatic Detection of Vessel Structure by Deep Learning Using Intravascular Ultrasound Images of the Coronary Arteries PLOS ONE 2021 [[paper]](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255577)
+`stent struct segmentation`, `deep learning`
 ### Delineation of Coronary Stents in Intravascular Ultrasound Pullbacks SPIE MI 2021 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/11598/115980Y/Delineation-of-coronary-stents-in-intravascular-ultrasound-pullbacks/10.1117/12.2580710.short)
-"important", `citations 2, 20250311`
-### Computer-Aided Detection of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences IVUS 2020 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/B9780128188330000102)
-`citations 1, 20250311`
+`important`, `citations 2, 20250311`, `deep learning`
+### Computer-Aided Detection of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences IVUS 2020 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/B9780128188330000102) [[book]](https://www.sciencedirect.com/book/edited-volume/9780128188330/intravascular-ultrasound)
+`Cited by 9 and finished in 20261205`, `Simone Balocco`, `Chapter 10`, `Intravascular Ultrasound - From Acquisition to Advanced Quantitative Analysis`
 ### Assessment of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences MP 2018 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1002/mp.13273)
-`citations 4, 20250311`
+`citations 4, 20250311`, `Multi-Scale Multi-Class Stacked Sequential Learning`
 ### Intra-coronary Stent Localization in Intravascular Ultrasound Sequences - A Preliminary Study MICCAIW-STENT 2017 [[paper]](https://link.springer.com/chapter/10.1007/978-3-319-67534-3_2)
-`citations 5, 20250311`
+`citations 5, 20250311`, `Multi-Scale Multi-Class Stacked Sequential Learning`
 ### Computer-aided Detection of Intracoronary Stent in Intravascular Ultrasound Sequences MP 2016 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/full/10.1118/1.4962927)
-`Citations 20, check in 20260109`, "reliable detection of stent struts", "a curve from stent shape estimation simultaneously fulfills three criteria: 1. the shape should cross as many struts as possible, 2. it should fulfill morphopogic constraints with respect to the vessel structure (e.g., no struts inside a calcified region), 3. given the rigidity of the stent meshes, the shape should be as regular as possible", "stent shape estimation and strut detection vs. strut detection and stent shape estimation", `citations 18, 20250311`
+`Citations 20, check in 20260109`, `reliable detection of stent struts`, `a curve from stent shape estimation simultaneously fulfills three criteria: 1. the shape should cross as many struts as possible, 2. it should fulfill morphopogic constraints with respect to the vessel structure (e.g., no struts inside a calcified region), 3. given the rigidity of the stent meshes, the shape should be as regular as possible", "stent shape estimation and strut detection vs. strut detection and stent shape estimation`, `citations 18, 20250311`, `multiScale multiClass stacked sequential learning`
 ### Learning to Detect Stent Struts in Intravascular Ultrasound IbPRIA 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-38628-2_68)
-`citations 7, 20250311`
+`citations 7, 20250311`, `Multi-Class Multi-Scale Stacked Sequential Learning`, `machine learning`
 ### Stent Shape Estimation through a Comprehensive Interpretation of Intravascular Ultrasound Images MICCAI 2013 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-40763-5_43)
-`worth considering`, `a curve from stent shape estimation simultaneously fulfills three criteria: 1. the shape should cross as many struts as possible, 2. it should fulfill morphopogic constraints with respect to the vessel structure (e.g., no struts inside a calcified region), 3. given the rigidity of the stent meshes, the shape should be as regular as possible`, `stent shape estimation and strut detection vs. strut detection and stent shape estimation`, `citations 7, 20250311`
+`worth considering`, `a curve from stent shape estimation simultaneously fulfills three criteria: 1. the shape should cross as many struts as possible, 2. it should fulfill morphopogic constraints with respect to the vessel structure (e.g., no struts inside a calcified region), 3. given the rigidity of the stent meshes, the shape should be as regular as possible`, `stent shape estimation and strut detection vs. strut detection and stent shape estimation`, `citations 7, 20250311`, `Multi-Scale Multi-Class Stacked Sequential Learning`, `machine learning`
 ### Stent Strut Detection by Classifying a Wide Set of IVUS Features MICCAIW-STENT 2012 [[paper]](https://refbase.cvc.uab.cat/files/HPC2012.pdf)
-`citations 6, 20250311`
+`citations 6, 20250311`, `AdaBoost`, `machine learning`
 ### Automatic Detection of Bioabsorbable Coronary Stents in IVUS Images Using a Cascade of Classifiers IEEE TITB 2010 [[paper]](https://ieeexplore.ieee.org/document/4801966)
-`a cascade of GentleBoost classifiers", "structural features", "Validation results of struts detection are very encouraging with an average F-measure of 81%`, `citations 21, 20250311`
-### Automatic stent border detection in intravascular ultrasound images 2003 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0531513103002887)
-### Chapter 10 - Computer-Aided Detection of Intracoronary Stent Location and Extension in Intravascular Ultrasound Sequences
-https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780128188330000102
+`a cascade of GentleBoost classifiers", "structural features", "Validation results of struts detection are very encouraging with an average F-measure of 81%`, `citations 21, 20250311`, `machine learning`
+### Automatic Stent Border Detection in Intravascular Ultrasound Images ICS 2003 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0531513103002887)
+`2D+3D`
 
 
 ## Registration (intra-sequence)
@@ -294,6 +298,8 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 `Cited by 24`
 ### Vessel Contour Detection in Intracoronary Images via Bilateral Cross-Domain Adaptation IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10114496)
 ""
+### Fully Automated Lumen and Vessel Contour Segmentation MedIA 2022 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1361841521003078)
+`Cited by 52`
 ### An Intravascular Ultrasound Segmentation Network Based on Multi-task Learning SPIE 2022 [[paper]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12277/122770D/An-intravascular-ultrasound-segmentation-network-based-on-multi-task-learning/10.1117/12.2616202.short)
 ### Advanced Deep Learning Methodology for Accurate Real-time Segmentation of High-resolution Intravascular Ultrasound Images IJCARD 2021 IF 3.2 [[papper]](https://www.sciencedirect.com/science/article/abs/pii/S0167527321010287)
 ""
@@ -301,7 +307,6 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 ""
 ### Automatic Segmentation of Coronary Lumen and External Elastic Membrane in Intravascular Ultrasound Images Using 8-layer U-Net BEO 2021
 `MeshGrid`
-### Automatic Coronary Wall Segmentation in Intravascular Ultrasound Images Using Binary Morphological Reconstruction UMB 2011
 ### Automatic Lumen Border Detection in IVUS Images Using Deep Learning Model and Handcrafted Features Ultrasonic Imaging 2021 [[paper]](https://journals.sagepub.com/doi/abs/10.1177/0161734620987288)
 ### Automatic lumen border detection in IVUS images using dictionary learning and kernel sparse representation BSPC 2021 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1746809421000860)
 `Cited by 11`
@@ -321,6 +326,8 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 ### Supervised machine learning for coronary artery lumen segmentation in intravascular ultrasound images 2020 [[paper]](https://onlinelibrary.wiley.com/doi/abs/10.1002/cnm.3348)
 ### Lumen & Media Segmentation of IVUS Images via Ellipse Fitting Using a Wavelet-Decomposed Subband CNN 2020 [[paper]](https://ieeexplore.ieee.org/abstract/document/9231871)
 `Cited by 14`
+### Vessel membrane segmentation and calcification location in intravascular ultrasound images using a region detector and an effective selection strategy CMPB 2020 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0169260719315767)
+`Cited by 12`
 ### Context-Aware Inductive Bias Learning for Vessel Border Detection in Multi-modal Intracoronary Imaging MICCAI 2019 [[paper]](https://link.springer.com/chapter/10.1007/978-3-030-32245-8_86)
 ""
 ### IVUS Image Segmentation Using Superpixel-Wise Fuzzy Clustering and Level Set Evolution AS 2019
@@ -346,8 +353,12 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 `Cited by 65`
 ### Automatic segmentation of the lumen region in intravascular images of the coronary artery MedIA 2017 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1361841517300920)
 `Cited by 50`
-### Automatic media-adventitia IVUS image segmentation based on sparse representation framework and dynamic directional active contour model CBM 2017 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482517300781)
+### Automatic Media-Adventitia IVUS Image Segmentation Based on Sparse Representation Framework and Dynamic Directional Active Contour Model CBM 2017 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482517300781)
 `Cited by 27`
+### Automatic segmentation of cross-sectional coronary arterial images CVIU 2017 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S1077314217301881)
+`Cited by 20`
+### A physics-based intravascular ultrasound image reconstruction method for lumen segmentation CBM 2016 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0010482516301160)
+`Cited by 13`
 ### Assessment of Image Features for Vessel Wall Segmentation in Intravascular Ultrasound Images IJCARS 2016 [[paper]](https://link.springer.com/article/10.1007/s11548-015-1345-4)
 `Cited by 38`, `The aim of the present study is to evaluate the capability of some of the most relevant state-of-the-art image features for segmenting IVUS images`, `The study is focused on Volcano 20 MHz frames not containing plaque or containing fibrotic plaques, and, in principle, it could not be applied to frames containing shadows, calcified plaques, bifurcations and side vessels`
 ### Graph-Based IVUS Segmentation with Efficient Computer-Aided Refinement IEEE TMI 2013 [[paper]](http://ieeexplore.ieee.org/document/6510480/)
@@ -360,30 +371,46 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 """
 ### Vessel Contour Detection in Intracoronary Images via Bilateral Cross-Domain Adaptation IEEE JBHI 2023 [[paper]](https://ieeexplore.ieee.org/document/10114496)
 ""
-### Automated Framework for Detecting Lumen and Media-Adventitia Borders in Intravascular Ultrasound Images UMB 2015
-``
+### Automated Framework for Detecting Lumen and Media-Adventitia Borders in Intravascular Ultrasound Images UMB 2015 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562915002355)
+`Cited by 54`
 ### Segmentation Method of Intravascular Ultrasound Images of Human Coronary Arteries CMIG 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611113001456)
-""
+`Cited by 55`
+### Segmentation of the Luminal Border in Intravascular Ultrasound B-mode Images Using a Probabilistic Approach MedIA 2013 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S136184151300011X)
+`Cited by 79`
 ### Intravascular Ultrasound Image Hard Plaque Recognition and Media-adventitia Border Detection IFMBE 2012
+### Probabilistic Segmentation of the Lumen from Intravascular Ultrasound Radio Frequency Data MICCAI 2012 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-33418-4_56)
+`Cited by 15`, `SVM classifier`, `40 mhz ivus sequences from rabbits and pigs`
 ### A Holistic Approach for the Detection of Media-Adventitia Border in IVUS MICCAI 2011 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-23626-6_51)
 ### A Snake-based Method for Segmentation of Intravascular Ultrasound Images and its in vivo Validation Ultrasonics 2011 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0041624X10001149)
-``
+`gradient vector flow (gvf) snake model`, `balloon snake`, `the improved GVF and balloon snake can be automatically initialized`
+### Automatic Coronary Wall Segmentation in Intravascular Ultrasound Images Using Binary Morphological Reconstruction UMB 2011 [[paper]](https://www.sciencedirect.com/science/article/pii/S0301562911002808)
+`Cited by 45`
 ### A Fully Automated Texture-based Approach for the Segmentation of Sequential IVUS Images 2010
 ### An Automatic Media-Adventitia Border Segmentation Approach for IVUS Images CinC 2010 [[paper]](https://ieeexplore.ieee.org/document/5737991)
 ### User-Agent Cooperation in Multiagent IVUS Image Segmentation IEEE TMI 2009 [[paper]](https://ieeexplore.ieee.org/document/4556630)
+``
+### An Inverse Scattering Algorithm for the Segmentation of the Luminal Border on Intravascular Ultrasound Data MICCAI 2009 [[paper]](https://link.springer.com/chapter/10.1007/978-3-642-04271-3_107)
 ``
 ### A Probabilistic Segmentation Method for the Identification of Luminal Borders in Intravascular Ultrasound Images CVPR 2008 [[paper]](https://ieeexplore.ieee.org/document/4587484)
 ``
 ### Detection of the Lumen and Media-Adventitia Borders in IVUS Imaging IEEE ICSP 2008
 ### Shape-driven Segmentation of the Arterial Wall in Intravascular Ultrasound Images IEEE TITB 2008
+### Image Analysis Techniques for Automated IVUS Contour Detection UMB 2008 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562908000707)
+`Cited by 95 and finished in 20261205`
 ### Automated IVUS Contour Detection Using Intesity Features and Radial Basis Function Approximation IEEE CBMS 2007
+### A Novel Active Contour Model for Fully Automated Segmentation of Intravascular Ultrasound Images - In Vivo Validation in Human Coronary Arteries CBM 2007
+``
 ### An Automated Model for Rapid and Reliable Segmentation of Intravascular Ultrasound Images 2006
 ### Shape-driven Segmentation of the Arterial Wall in Intravascular Ultrasound Images CVII 2006
 ### Statistical Strategy for Anisotropic Adventitia Modelling in IVUS IEEE TMI 2006
 ### A Deterministic-Statistic Adventitia Detection in IVUS Images 2005
 ### Automatic 3D Segmentation of Intravascular Ultrasound Images Using Region and Contour Information MICCAI 2005
 ### Supervised Texture Classification for Intravascular Tissue Characterization 2005
+### Detection of Luminal Contour Using Fuzzy Clustering and Mathematical Morphology in Intravascular Ultrasound Images IEEE EMBC 2005 [[paper]](https://ieeexplore.ieee.org/document/1617226)
+``
 ### Multi-agent Segmentation of IVUS Images PR 2004
+### Fully Automatic Luminal Contour Segmentation in Intracoronary Ultrasound Imaging-A Statistical Approach IEEE TMI 2004
+``
 ### Intravascular Ultrasound Image Segmentation - A Fast-Marching Method MICCAI 2003 [[paper]](https://link.springer.com/chapter/10.1007/978-3-540-39903-2_53)
 ""
 ### Evaluation of Three-Dimensioanl Segmentation Algorithms for the Identification of Luminal and Medial-Adventitial Borders in Intravascular Ultrasound Images IEEE TMI 2000
@@ -402,10 +429,13 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 ![x](iShot_2025-01-13_13.28.46.png)
 ### 血管内超声灰阶图像的自动组织标定
 ""
-### 基于 snake 模型的 IVUS 图像序列三维分割方法
-""
 ### 结合极坐标建模与神经网络的IVUS图像分割 光电工程 2023
 ""
+### 结合图像增强的心血管内超声中-外膜边缘检测 中国图像图形学报 2012
+``
+![x](iShot_2026-12-01_20.57.57.png)
+### 基于snake模型的IVUS图像序列三维分割方法 图学学报 2011 [[paper]](http://www.txxb.com.cn/CN/abstract/abstract905.shtml)
+`zheng sun`
 
 
 ## Artifacts
@@ -459,6 +489,8 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 ``
 
 ## Generation
+### Realistic IVUS Image Generation in Different Intraluminal Pressures UMB 2012 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0301562912004693)
+`Cited by 18`
 ### 血管内超声图像的仿真 声学学报 2008
 
 
@@ -471,6 +503,7 @@ https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B97801281883
 ### Relation between Plaque Type - Plaque Thickness - Blood Shear Stress - and Plaque Stress in Coronary Arteries Assessed by X-ray Angiography and Intravascular Ultrasound MP 2012 [[paper]](https://aapm.onlinelibrary.wiley.com/doi/abs/10.1118/1.4760993)
 `Citations 16, check in 20260109`
 ### Standardized Evaluation Methodology and Reference Database for Evaluating IVUS Image Segmentation CMIG 2014 [[paper]](https://www.sciencedirect.com/science/article/abs/pii/S0895611113001298)
+`Cited by 185`
 
 
 ## Medicine
@@ -513,3 +546,7 @@ Key Technologies of New Type of Intravascular Ultrasound Image Processing FSURG 
 https://www.frontiersin.org/articles/10.3389/fsurg.2021.770106/full
 
 SpeckleGAN - A Generative Adversarial Network with an Adaptive Speckle Layer to Augment Limited Training Data for Ultrasound Image Processing IJCARS 2020
+
+## Transducers
+### Recent Advances in Transducers for Intravascular Ultrasound (IVUS) Imaging Sensors 2021 IF 3.9 [[paper]](https://www.mdpi.com/1424-8220/21/10/3540)
+`Cited by 161, 20261205`
